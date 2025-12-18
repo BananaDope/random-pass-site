@@ -1,0 +1,202 @@
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-image: url("images/image.png");
+    background-size: cover;
+    
+}
+
+#container {
+    margin: 100px auto 0 auto;
+    /* text-align: start; */
+    width: 600px;
+    height: 600px;
+    background-color: #1F2937;
+    padding: 75px 50px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    /* justify-content: space-around; */
+}
+
+#container > *{
+    margin: 0;
+    padding: 0;
+}
+
+#txt-heading{
+    font-family: "Karla", sans-serif;
+    font-style: normal;
+    font-weight: 800;
+    font-size: 40px;
+    line-height: 40px;
+    /* or 100% */
+    letter-spacing: -0.025em;
+
+    /* white */
+    color: #FFFFFF;
+}
+
+#txt-heading-random{
+    font-family: 'Karla';
+    font-style: normal;
+    font-weight: 800;
+    font-size: 40px;
+    line-height: 40px;
+    /* or 100% */
+    letter-spacing: -0.025em;
+    
+    /* green */
+    color: #4ADF86;
+}
+
+
+/* Supporting text */
+#supporting-text{
+/* text-xl/leading-7/font-normal */
+margin-top: 20px;
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 32px;
+line-height: 28px;
+/* identical to box height, or 140% */
+
+/* Medium grey */
+color: #D5D4D8;
+}
+
+#generate{
+    display: flex;
+    /* justify-content: center;
+    align-items: center */
+    flex-direction: row;
+    margin-top: 100px;
+    /* background-color: #10B981; */
+    margin-left: 0;
+}
+#generate-btn{
+    background-color: #10B981;
+    padding: 15px 20px;
+    border-radius: 10px;
+    color: white;
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+}
+#generate-btn:hover{
+    cursor: pointer;
+    box-shadow: 0px 0px 10px 1px #10B981;
+}
+#generate-btn:active{
+    box-shadow: 0px 0px 10px 5px #10B981;
+}
+
+#slider{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: fit-content;
+    /* border: 1px dotted blue; */
+}
+#slider>* {
+    margin: 0;
+    padding-left: 10px;
+    margin-left: 10px;
+}
+#slider-display{
+    /* padding-left: 20px; */
+    font-size: 30px;
+    color: white;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+hr {
+    flex: none;        /* Prevent flex shrinking/growing */
+    width: 100%;       /* Force full width */
+    color:#2F3E53;
+    border: none;           /* Remove default styling */
+    border-top: 3px solid #2F3E53;  /* Set line thickness and color */
+    width: 100%;            /* Optional: full width */
+}
+
+#linebreak{
+    margin: 50px 0;
+    color: #2F3E53;
+    background-color: #2F3E53;
+}
+
+#passwords{
+    margin: 0 auto;
+    /* display: inline; */
+    display: flex;
+    gap: 50px;
+    margin-top: 40px;
+    width: 600px;
+    height: 100%;
+    /*Style this please*/
+ 
+}
+
+#passwords > button{
+    width: 300px;
+    height: 50px;
+    border-radius: 5px;
+    background-color: #273549;
+    color: #55F991;
+    border: none;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 100%;
+    white-space: normal;      /* allows text to wrap */
+    overflow-wrap: break-word; /* break long words if necessary */
+    min-width: 0;   /*This and the one below ensure no button growing*/
+    box-sizing: border-box; /* width includes padding & border */
+}
+#passwords > button:hover{
+    cursor: pointer;
+    box-shadow: 0 0 10px 2px #55F991;
+}
+#passwords > button:active{
+    cursor: pointer;
+    box-shadow: 0 0 16px 6px #55F991;
+}
+
+#char-choice-container{
+    margin: 40px auto 0 auto;
+    width: 500px;
+    height: 100%;
+}
+
+#char-choice{
+    width: 100%;
+    height: 60px;
+    padding: 0 20px;
+    border-radius: 5px;
+    background-color: #273549;
+    border: none;
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    box-sizing: border-box;
+    margin: 0 auto;
+    text-align: center;
+    color: #55F991;
+    /* border: 10px dotted blue; */
+}
+
+#char-choice:hover{
+    cursor: pointer;
+    box-shadow: 0 0 10px 2px;
+}
+#char-choice:active{
+    cursor: pointer;
+    box-shadow: 0 0 16px 6px;
+}
+
+/*Now make a gradient of color: #55F991; to RED of 3 colors for char-choice each choice.*/
+/*#55F991 > #3FAB8B > #EB491C */
+/*Just change it in JS*/
